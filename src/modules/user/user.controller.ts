@@ -170,7 +170,7 @@ const storageType = StorageTypeEnum.MEMORY
 router.patch(
     routes.profileImage,
     auth,
-    uploadFile(storageType).single("image"),
+    uploadFile({storageType}).single("image"),
     fileCheck(storageType),
     successRes(
         async (req, res) => {
