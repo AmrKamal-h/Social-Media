@@ -37,7 +37,6 @@ export interface IUser {
     // friendRequests:
 }
 
-
 export type HUser = HydratedDocument<IUser>
 
 

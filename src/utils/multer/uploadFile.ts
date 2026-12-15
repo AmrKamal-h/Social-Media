@@ -25,6 +25,7 @@ export const imageMimeTypes = [
 
 export const uploadFile = ({ dest = "/general", storageType = StorageTypeEnum.HARD }: {
     dest?: string,
+    
     storageType?: StorageTypeEnum
 }) => {
     let storage

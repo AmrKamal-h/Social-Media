@@ -166,12 +166,12 @@ router.patch(routes.updatePassword, auth, validation(updatePasswordSchema), succ
     }
 }))
 
-
+const storageType = StorageTypeEnum.MEMORY
 router.patch(
     routes.profileImage,
     auth,
-    uploadFile({ storageType: StorageTypeEnum.MEMORY }).single("image"),
-    fileCheck(StorageTypeEnum.MEMORY),
+    uploadFile(storageType).single("image"),
+    fileCheck(storageType),
     successRes(
         async (req, res) => {
             if (!req.file) {
